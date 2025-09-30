@@ -35,10 +35,10 @@ executeScheduledTasks()
 
 // Eslint
 if (process.env.__ESLINT__ === 'true') {
-    const command = 'npm'
-    const args = ['run', 'lint:fix', '--silent']
-    const options = {stdio: 'inherit', shell: true}
-    const eslintProcess = spawn(command, args, options)
+    const eslintProcess = spawn('npm run lint:fix --silent', {
+        stdio: 'inherit',
+        shell: true
+    })
 
     eslintProcess.on('close', function (code) {
         if (code !== 0) process.exit(1)

@@ -5,7 +5,4 @@ export {default as Permission} from './permission'
 export {default as Role} from './role'
 export {default as Admin} from './admin'
 export {default as User} from './user'
-export {default as UserRole} from './user-role'
-export {default as UserPermissionGroup} from './user-permission-group'
-export {default as UserPermission} from './user-permission'
-
+export {default as Notification} from './notifications'

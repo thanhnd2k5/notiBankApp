@@ -7,6 +7,10 @@ import { SafeAreaProvider } from 'react-native-safe-area-context'
 
 import { QueryProvider } from '@/providers'
 import RootNavigation from '@/navigation/RootNavigation'
+import { notificationService } from '@/services/notificationService'
+
+// Khởi tạo notification service
+notificationService;
 
 export default function App() {
   return (
